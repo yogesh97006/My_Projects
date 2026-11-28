@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css" />
+    <title>Login Page</title>
+</head>
+<body>
+    <div class="container">
+        <div id="signup" class="form_container">
+            <h1>Sign Up</h1>
+            <form id="signup_form">
+                <div class="form_div">
+                    <label for="username">username :</label>
+                    <input type="text" name="username" id="signup_username"/>
+                </div>
+                <div class="form_div">
+                    <label >password :</label>
+                    <input type="password" name="password" id="signup_password"/>
+                </div>
+                <input type="submit" value="submit" id="signup_submit"/>
+                <p class="toggle_form">Existing user? <span id="signin_text">sign in</span></p>
+                <p class="message"></p>
+            </form>
+        </div>
+        <div id="signin" class="form_container" style="display:none">
+            <h1>Sign In</h1>
+            <form id="signin_form">
+                <div class="form_div">
+                    <label for="username">username :</label>
+                    <input type="text" name="username" id="signin_username"/>
+                </div>
+                <div class="form_div">
+                    <label >password :</label>
+                    <input type="password" name="password" id="signin_password"/>
+                </div>
+                <input type="submit" value="submit" id="signin_submit"/>
+                <p class="toggle_form">Create a New Account? <span id="signup_text">sign up</span></p>
+                <p id="message"></p>
+            </form>
+        </div>
+    </div>
+     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+     <script src="./config.js"></script>
+     <script src="./index.js"></script>
+</body>
+</html>

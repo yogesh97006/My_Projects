@@ -1,0 +1,38 @@
+.container{
+    width: 30em;
+    height: 20em;
+    background-color: aqua;
+    color: black;
+    padding: 2em;
+    border: 2px solid black;
+    box-shadow: 0px 0px 30px black;
+    margin: 10em auto;
+    text-align: center;
+}
+
+.form_div{
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 1em;
+}
+
+#signup_submit,#signin_submit{
+    font-size: 1em;
+    width: 5em;
+    height: 2.5em;
+    color: black;
+    margin-top: 2em;
+    border-radius: 0.5em;
+    padding: 0.5em;
+}
+
+.toggle_form{
+    color:rgb(0, 0, 0);
+    text-decoration: underline;
+    /* font-weight: 800; */
+}
+
+.toggle_form span:hover{
+    cursor: pointer;
+    color:midnightblue;
+}
