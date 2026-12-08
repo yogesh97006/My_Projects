@@ -1,0 +1,31 @@
+.form{
+    width: 30em;
+    height: 17em;
+    border: 2px solid rgb(77, 77, 77,0.7);
+    padding: 0.5em;
+    text-align: center;
+    border-radius: 10px;
+    margin: 10em auto;
+}
+.form:nth-child(1){
+    height: 20em;
+}
+
+.input_elements{
+    display: flex;
+    justify-content: space-between;
+    margin: 0.5em 1em;
+}
+
+.hidden{
+    display: none;
+}
+
+.link{
+    text-decoration: underline;
+}
+
+#signup_link:hover,#signin_link:hover{
+ color: blue;
+ cursor: pointer;
+}

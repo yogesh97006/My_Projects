@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authentication</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="container">
+        <form class="form" id="signup" >
+            <h1>Sign Up</h1>
+            <div class="input_elements">
+                <label for="email">email :</label>
+                <input type="email" name="email" id="signup_email" class="email"/>
+            </div>
+            <div class="input_elements">
+                <label for="username">username :</label>
+                <input type="text" name="username" id="signup_username" class="username"/>
+            </div>
+            <div class="input_elements">
+                <label for="phone">phone :</label>
+                <input type="tel" name="phone" id="signup_phone" class="phone"/>
+            </div>
+            <div class="input_elements">
+                <label for="password">password :</label>
+                <input type="password" name="password" id="signup_password" class="password"/>
+            </div>
+            <div>
+                <input type="submit" value="submit" id="signup_submit"/>
+            </div>
+            <p class="link">Already Have Account! <span id="signin_link">Sign in</span></p>
+            <p id="signup_message"></p>
+        </form>
+        <form class="form hidden" id="signin" >
+            <h1>Sign in</h1>
+            <div class="input_elements">
+                <label for="email">email :</label>
+                <input type="email" name="email" id="signin_email" class="email"/>
+            </div>
+            <div class="input_elements">
+                <label for="password">password :</label>
+                <input type="password" name="password" id="signin_password" class="password"/>
+            </div>
+            <div>
+                <input type="submit" value="submit" id="signin_submit"/>
+            </div>
+            <p class="link">Create New Account? <span id="signup_link">Sign up</span></p>
+            <p id="signin_message"></p>
+        </form>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+*{
+   padding: 0%;
+   margin: 0;
+   box-sizing: border-box;
+}
+
+.conatiner{
+   background-color: aqua;
+   text-align: center;
+   height: 100vh;
+   padding: 2em 5em;
+}
+
+.input_fields  input{
+   margin: 2.5em 0;
+   height: 2.5em;
+   width: 15%;
+}
+
+.input_fields button{
+      margin: 2.5em 0;
+height: 2.5em;
+width: 4%;
+}
+
+.button{
+    width: 4em;
+    height: 2em;
+    color: aliceblue;
+    border: none;
+    margin: 0 5px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.all_tasks h2{
+   margin: 1em 0;
+}
+
+.button:nth-child(1){
+   background-color: red;
+}
+.button:nth-child(2){
+   background-color: rgb(25, 0, 255);
+}
+.button:nth-child(3){
+   background-color: rgb(148, 46, 216);
+}
+.button:nth-child(4){
+   background-color: rgb(29, 223, 71);
+}
+
+#show{
+   display: none;
+}
+
+.list_container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid grey;
+    padding: 10px 20px;
+    margin: 1em;
+    background-color: aliceblue;
+}
+
+.list_container p{
+    font-size: 1.25em;
+}
